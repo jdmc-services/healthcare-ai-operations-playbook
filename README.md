@@ -175,7 +175,7 @@ AI-Style Incident Report
 ========================
 
 Total alerts analyzed: 5
-Most common alert type: connectivity
+Most common alert type: latency
 Most frequent severity level: high
 ```
 
@@ -224,50 +224,15 @@ Potential outcomes to evaluate in a separately authorized pilot include:
 
 ### Run the Full AI Operations Demo
 
-From the root of the repository, run:
-
-```bash
-python run_ai_operations_demo.py
-```
-
-This will execute both:
-
-- the Helpdesk Operational Report generator
-- the Network Incident Report generator
-
-and print the combined output to the terminal.
-
----
+The root entry point `run_ai_operations_demo.py` invokes the two report scripts. Those scripts use relative data paths, so the combined runner requires a separate working-directory fix before it can be recommended from the repository root. Use the individual module commands above. No runner behavior is changed by this documentation update.
 
 ### Network Incident Analysis Example
 
-Navigate to the network analysis module:
-
-```
-cd ai-network-incident-analysis/scripts
-```
-
-Run the incident report generator:
-
-```
-python generate_incident_report.py
-```
-
----
+Use the first network example above; run from `ai-network-incident-analysis/scripts`. All five alert types occur once in the supplied fixture. The script selects the first tied value, `latency`; it does not establish a dominant alert pattern.
 
 ### Helpdesk Automation Example
 
-Navigate to the helpdesk module:
-
-```
-cd ai-helpdesk-automation/scripts
-```
-
-Run the helpdesk report generator:
-
-```
-python generate_helpdesk_report.py
-```
+Use the first helpdesk example above; run from `ai-helpdesk-automation/scripts`. Count existing labels and compare them with the fictional input.
 
 ## License
 
