@@ -5,9 +5,9 @@
 ![Infrastructure](https://img.shields.io/badge/Infrastructure-Engineering-orange)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-AI-driven operational automation frameworks demonstrating how artificial intelligence can assist IT operations teams with analyzing infrastructure data and supporting incident response workflows.
+An independent educational playbook connecting deterministic Python reporting with optional, separately performed AI analysis of synthetic IT operations data. Built by JD McClain.
 
-This repository demonstrates practical examples of AI-assisted automation applied to:
+This repository provides reporting examples and prompt materials for:
 
 • Helpdesk operations  
 • Network incident analysis  
@@ -16,6 +16,21 @@ This repository demonstrates practical examples of AI-assisted automation applie
 All datasets included in this repository are fictional and used only for demonstration and educational purposes.
 
 ---
+
+## Start here
+
+**Audience:** Infrastructure and service-operations practitioners, leaders and learners. **Status:** Synthetic reporting examples and prompt references; no live integrations, autonomous remediation or measured service improvements.
+
+1. Read the [helpdesk module](ai-helpdesk-automation/README.md) or [network module](ai-network-incident-analysis/README.md).
+2. Run its report from the documented scripts directory with the included fictional CSV.
+3. Inspect the output against the input, then optionally use the [helpdesk prompts](ai-helpdesk-automation/prompts/helpdesk-ai-analysis-prompts.md) or [network prompts](ai-network-incident-analysis/prompts/network-incident-prompts.md) with fictional content only.
+
+| Implemented example | Separate proposed activity |
+|---|---|
+| CSV parsing, label counts and fixed narrative text | Model-generated interpretation and root-cause hypotheses |
+| Terminal reports | Production monitoring, workflow integration and incident response |
+
+The architecture diagrams below describe a possible workflow, not a fully implemented AI platform. The report titles containing "AI" do not establish that inference occurred. Cloud operations is an extension area, not a verified live monitoring capability.
 
 ## AI Operations Platform Overview
 
@@ -122,13 +137,13 @@ Alerts and events are exported into structured formats such as CSV files, logs, 
 Python scripts analyze operational data to identify patterns, summarize incidents, and categorize events.
 
 4. **AI Prompt Engine**  
-AI models evaluate the processed data using structured prompts to assist with analysis.
+A learner may separately evaluate a fictional report with an approved AI tool and the supplied prompts. The inspected report generators do not call an AI model.
 
 5. **Incident Classification**  
-The AI system categorizes the incident type based on operational signals.
+The example scripts count existing category labels in the CSV data; they do not infer new incident classes.
 
 6. **Root Cause Suggestions**  
-AI proposes likely root causes and troubleshooting steps for engineers.
+Root-cause suggestions are a proposed, separately reviewed AI exercise; the reporting scripts do not generate or verify them.
 
 7. **Operational Summary Report**  
 Engineers receive a summarized report that supports decision-making and incident response.
@@ -195,7 +210,7 @@ Most frequent priority level: medium
 
 ## Operational Value
 
-AI-assisted automation can help organizations:
+Potential outcomes to evaluate in a separately authorized pilot include:
 
 - Reduce mean time to resolution (MTTR)
 - Improve incident classification accuracy
@@ -257,3 +272,15 @@ python generate_helpdesk_report.py
 ## License
 
 This project is licensed under the MIT License.
+
+
+## Learning evidence and boundaries
+
+Use fictional information only. Never substitute employer, client, patient, student or production records, credentials, internal configurations or nonpublic metrics. Public AI tools are not approved destinations for confidential information. Any optional external AI processing requires separate review of provider settings and terms.
+
+**Exercise:** Explain one count in the report, identify one limitation, propose two hypotheses and state what evidence would be needed to distinguish them. If you use AI, record its errors and your verification steps. Produce an original one-page operational brief with actual observations, assumptions, proposed measures and limitations. No MTTR reduction or classification improvement has been measured by these examples.
+
+- [Technology Fluency](https://jdmc-services.github.io/technology-fluency-30-days/)
+- [Portfolio evidence guide](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html)
+
+This is independent educational work; it does not represent a Mission-Critical Healthcare Environment or a Regional Technical College.
